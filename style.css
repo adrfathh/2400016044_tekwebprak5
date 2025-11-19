@@ -1,0 +1,530 @@
+/* body{
+    padding: 0;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+} */
+
+/* NAVBAR */
+
+/* .navbar{
+    padding: 0 10rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: auto;
+    height: 6.5rem;
+    border-bottom: 1.5px solid #C5C5C5;
+} */
+
+/* .logo_header{
+    height: 6.4rem;
+} */
+
+/* .navigation{
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+} */
+
+/* .nav-link{
+    display: flex;
+    gap: 1rem;
+} */
+
+/* .nav-button{
+    display: flex;
+    gap: 8px;
+} */
+
+/* .nav-link a{
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 14x;
+} */
+
+
+/* .nav-button a{
+    width: 5rem;
+    height: 38px;
+    border: 1px solid #3478F6;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    text-align: center;
+} */
+
+/* .nav-button a.nb1{
+    color: #3478F6;
+} */
+
+/* .nav-button a.nb2{
+    color: white;
+    background-color: #3478F6;
+} */
+
+/* WRAPPER */
+
+/* .wrapper{
+    padding: 0 10rem;
+    width: 100%;
+} */
+
+/* SECTION 1 */
+
+/* .section1{
+    padding: 1.5rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 45rem;
+} */
+
+/* .left-content{
+    width: 50rem;
+} */
+
+/* .header-text{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+} */
+
+/* .header-text h1{
+    width: 45rem;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 72px;
+    color: #3478F6;
+} */
+
+/* .header-text p{
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 35px;
+    color: #000000;
+} */
+
+/* .header-button{
+    display: flex;
+    gap: 15px;
+} */
+
+/* .header-button a{
+    width: 179px;
+    height: 44px;
+    border-radius: 8px;
+    text-align: center;
+    padding: 10px;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+} */
+
+/* .header-button a.hb1{
+    color: white;
+    background-color: #3478F6;
+} */
+
+/* .header-button a.hb2{
+    color: #3478F6;
+    border: 2px solid #3478F6;
+} */
+
+/* .ilustation{
+    width: 600px;
+    height: 600px;
+} */
+
+/* SECTION 2 */
+
+/* .section2{
+    background-color: #EDEBFE;
+    margin: 0 -10rem;
+    padding: 6rem 10rem;
+    text-align: center;
+} */
+
+/* .section2 > h1{
+    font-weight: 600;
+    font-size: 35px;
+    margin-bottom: 10px;
+} */
+
+/* .section2 > p{
+    font-weight: 400;
+    font-size: 19px;
+    margin-bottom: 40px;
+} */
+
+/* .card-wrapper{
+    display: flex;
+    justify-content: space-between;
+    gap: 23px;
+} */
+
+/* .card{
+    height: 25rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 16px;
+    background-color: white;
+    border: 1px solid #C5C5C5;
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: 0px 4px 4px 0px #00000040;
+} */
+
+/* .card img{
+    width: 80px;
+    height: 80px;
+    align-self: center;
+} */
+
+/* SECTION 3 */
+
+/* .section3{
+    padding: 10rem 0;
+} */
+
+/* .card-launch{
+    padding: 42px 0;
+    background-color: #E1EBFE;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+} */
+
+/* .card-launch img{
+    width: 50px;
+    height: 50px;
+} */
+
+/* .card-launch h1{
+    font-weight: 600;
+    font-size: 35px;
+} */
+
+/* .card-launch p{
+    font-weight: 400;
+    font-size: 18px;
+    width: 40rem;
+    text-align: center;
+} */
+
+/* .card-launch a{
+    width: 12rem;
+    height: 4rem;
+    background-color: #3478F6;
+    color: white;
+    font-weight: 600;
+    font-size: 18px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+
+/* FOOTER */
+
+/* .footer{
+    margin: 0 -10rem;
+    background-color: #121827;
+} */
+
+/* .footer-wrapper{
+    padding: 6rem 10rem 6rem 10rem;
+    color: white;
+} */
+
+/* .left{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+} */
+
+/* .left > img{
+    width: 7.5rem;
+} */
+
+/* .left > p{
+    font-weight: 400;
+    font-size: 14px;
+} */
+
+/* .middle > h1{
+    font-weight: 600;
+    font-size: 14px;
+} */
+
+/* .middle a{
+    font-weight: 400;
+    font-size: 14px;
+} */
+
+/* .right > h1{
+    font-weight: 600;
+    font-size: 14px;
+} */
+
+/* .right a{
+    font-weight: 400;
+    font-size: 14px;
+} */
+
+/* .middle, .right{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+} */
+
+/* .contact-parents{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+} */
+
+/* .contact{
+    display: flex;
+    gap: 10px;
+} */
+
+/* .contact img{
+    width: 24px;
+    height: 24px;
+} */
+
+/* .contact p{
+    font-weight: 400;
+    font-size: 14px;
+    color: white;
+} */
+
+/* .footer-wrapper{
+    display: flex;
+    justify-content: space-between;
+} */
+
+/* .last-wrapper{
+    padding: 0 10rem;
+} */
+
+/* .footer-copyright{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: 1px solid #C5C5C5;
+    text-align: center;
+    color: white;
+    height: 90px;
+} */
+
+/* .footer-copyright p{
+    font-weight: 400;
+    font-size: 14px;
+} */
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+    /* NAVBAR */
+    .navbar {
+        padding: 0 1.5rem;
+        height: 5rem;
+    }
+
+    .logo_header {
+        height: 4rem;
+    }
+
+    .navigation {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .nav-link {
+        display: none;
+    }
+
+    .nav-button {
+        gap: 8px;
+    }
+
+    .nav-button a {
+        width: 4.5rem;
+        height: 32px;
+        padding: 6px;
+        font-size: 11px;
+    }
+
+    /* WRAPPER */
+
+    .wrapper {
+        padding: 0 1.5rem;
+    }
+
+    /* SECTION 1 */
+
+    .section1 {
+        flex-direction: column;
+        height: auto;
+        padding: 2rem 0;
+        gap: 2rem;
+    }
+
+    .left-content {
+        width: 100%;
+    }
+
+    .header-text {
+        gap: 1rem;
+        text-align: center;
+    }
+
+    .header-text h1 {
+        width: 100%;
+        font-size: 28px;
+        line-height: 42px;
+    }
+
+    .header-text p {
+        font-size: 14px;
+        line-height: 24px;
+    }
+
+    .header-button {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .header-button a {
+        width: 100%;
+        max-width: 250px;
+        font-size: 14px;
+    }
+
+    .ilustation {
+        width: 100%;
+        height: auto;
+        max-width: 350px;
+    }
+
+    /* SECTION 2 */
+    .section2 {
+        margin: 0 -1.5rem;
+        padding: 3rem 1.5rem;
+    }
+
+    .section2 > h1 {
+        font-size: 24px;
+        margin-bottom: 8px;
+    }
+
+    .section2 > p {
+        font-size: 14px;
+        margin-bottom: 24px;
+    }
+
+    .card-wrapper {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .card {
+        height: auto;
+        padding: 24px 16px;
+    }
+
+    .card h1 {
+        font-size: 18px;
+    }
+
+    .card p {
+        font-size: 14px;
+    }
+
+    /* SECTION 3 */
+    .section3 {
+        padding: 4rem 0;
+    }
+
+    .card-launch {
+        padding: 32px 20px;
+        gap: 20px;
+    }
+
+    .card-launch h1 {
+        font-size: 24px;
+        text-align: center;
+        padding: 0 10px;
+    }
+
+    .card-launch p {
+        font-size: 14px;
+        width: 100%;
+        padding: 0 10px;
+    }
+
+    .card-launch a {
+        width: 100%;
+        max-width: 250px;
+        height: 3.5rem;
+        font-size: 16px;
+    }
+
+    /* FOOTER */
+    .footer {
+        margin: 0 -1.5rem;
+    }
+
+    .footer-wrapper {
+        padding: 3rem 1.5rem;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .left {
+        gap: 16px;
+    }
+
+    .left > img {
+        width: 6rem;
+    }
+
+    .left > p {
+        font-size: 12px;
+    }
+
+    .contact p {
+        font-size: 12px;
+    }
+
+    .middle, .right {
+        gap: 8px;
+    }
+
+    .middle > h1, .right > h1 {
+        font-size: 14px;
+        margin-bottom: 4px;
+    }
+
+    .middle a, .right a {
+        font-size: 12px;
+    }
+
+    .last-wrapper {
+        padding: 0 1.5rem;
+    }
+
+    .footer-copyright {
+        height: 70px;
+    }
+
+    .footer-copyright p {
+        font-size: 12px;
+    }
+}
